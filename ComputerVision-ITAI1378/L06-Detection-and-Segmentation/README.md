@@ -7,7 +7,7 @@ Locate and label objects in images and compare bounding boxes with pixel-level m
 Use pretrained YOLO11 nano for detection and segmentation, compare confidence thresholds, and pass detected boxes to SAM 2 for prompt-based masks. This notebook performs pretrained inference; it does not show model fine-tuning.
 
 ## Saved results
-On the bus sample the detector reports five objects: four people and a bus. At confidence thresholds 0.10, 0.25 and 0.70, the saved counts are 6, 5 and 4. The second sample reports two people and one tie; YOLO11-seg reports three masks. The saved SAM 2 output reports five masks for five YOLO boxes. These are examples, not dataset-wide accuracy metrics. [Saved visualizations](results/).
+On the bus sample the detector reports five objects: four people and a bus. At confidence thresholds 0.10, 0.25 and 0.70, the saved counts are 6, 5 and 4. The second sample reports two people and one tie; YOLO11-seg reports three masks. The saved SAM 2 output reports five masks for five YOLO boxes. These are examples, not dataset-wide accuracy metrics. [Saved visualizations](results/README.md).
 
 ## Key findings for review
 Changing the confidence threshold changes the number of detections. SAM 2 supplies masks from prompts while YOLO supplies class labels. The notebook's illustrated IoU titles are approximate and two are substantially inaccurate; see the review checklist before publication.
