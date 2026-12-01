@@ -7,7 +7,7 @@ Explore how image pixels can be manipulated to enhance images, detect edges, and
 The notebook creates a 200 × 200 geometric test image and applies grayscale conversion, brightness and contrast changes, convolution, histogram equalization, CLAHE, geometric transformations, and combined effects. Three experiments examine clipping, blur and edge detail, and HSV color segmentation.
 
 ## Saved results
-The saved HSV mask selected 18.27% of pixels. The saved Laplacian variance decreased from 403.89 without blur to 2.08 with a 15 × 15 kernel. These figures describe this particular generated image. [Saved visualizations](results/).
+The saved HSV mask selected 18.27% of pixels. The saved Laplacian variance decreased from 403.89 without blur to 2.08 with a 15 × 15 kernel. These figures describe this particular generated image. [Saved visualizations](results/README.md).
 
 ## Key findings for review
 Clipping can remove intensity detail, blur reduces measured edge detail, and fixed HSV thresholds can be sensitive to image conditions. The notebook's claims about the internal design of Nano Banana should be checked; its demonstration is a conceptual simulation, not an implementation of that product.
