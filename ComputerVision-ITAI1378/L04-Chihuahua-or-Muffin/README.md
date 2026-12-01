@@ -7,7 +7,7 @@ Classify a small image as a Chihuahua or a muffin.
 Resize images to 224 × 224, normalize them, flatten the pixels, and train a fully connected PyTorch network for three epochs with SGD. This notebook does not implement a CNN or transfer learning.
 
 ## Saved results
-The saved training log reports validation accuracy of 80.00%, 86.67%, and 90.00% over three epochs on 30 validation images. The notebook reports 120 training images. These saved values require verification because some outputs do not match the current code. The sample and prediction plots have no embedded images. See [results](results/).
+The saved training log reports validation accuracy of 80.00%, 86.67%, and 90.00% over three epochs on 30 validation images. The notebook reports 120 training images. These saved values require verification because some outputs do not match the current code. The sample and prediction plots have no embedded images. See [results](results/README.md).
 
 ## Key findings for review
 The saved validation score rises across the three epochs, but a small validation set does not establish performance on new data. The model applies softmax before `CrossEntropyLoss`, which expects logits; review before retraining.
