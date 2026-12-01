@@ -7,7 +7,7 @@ Classify Chihuahua and muffin images and compare CNN training configurations.
 A three-block convolutional network uses 128 × 128 images, augmentation, dropout, cross-entropy loss and Adam. The notebook also describes experiments with more epochs, a lower learning rate and a fourth convolution block.
 
 ## Saved results
-The saved baseline log reports 96.67% validation accuracy (29 of 30), with a confusion matrix of `[[16, 1], [0, 13]]`. The notebook reports 100% validation accuracy for a 30-epoch experiment and 96.67% for each of two other experiments. **These experiment results need verification:** the experiment cell's saved output omits the epoch logs that its current training function prints, and the comparison table uses hard-coded numbers. [Saved plots](results/).
+The saved baseline log reports 96.67% validation accuracy (29 of 30), with a confusion matrix of `[[16, 1], [0, 13]]`. The notebook reports 100% validation accuracy for a 30-epoch experiment and 96.67% for each of two other experiments. **These experiment results need verification:** the experiment cell's saved output omits the epoch logs that its current training function prints, and the comparison table uses hard-coded numbers. [Saved plots](results/README.md).
 
 ## Key findings for review
 Validation results can guide comparison, but repeated experiments on the same 30 images make the scores less reliable as estimates of performance on unseen data. A separate test set would help.
