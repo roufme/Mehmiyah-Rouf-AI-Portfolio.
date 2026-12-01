@@ -13,10 +13,10 @@ I am a student in the Artificial Intelligence and Robotics program at Houston Ci
 
 Instructor: Professor Patricia McManus
 
-- [Image Processing Fundamentals](ComputerVision-ITAI1378/L02-Image-Processing/) — classical image operations and experiments.
-- [Chihuahua or Muffin](ComputerVision-ITAI1378/L04-Chihuahua-or-Muffin/) — fully connected image classifier.
-- [Chihuahua or Muffin with a CNN](ComputerVision-ITAI1378/L05-Chihuahua-or-Muffin-CNN/) — CNN classification and experiments.
-- [Object Detection and Segmentation](ComputerVision-ITAI1378/L06-Detection-and-Segmentation/) — YOLO11 and SAM 2 demonstrations.
+- [Image Processing Fundamentals](ComputerVision-ITAI1378/L02-Image-Processing/README.md) — classical image operations and experiments.
+- [Chihuahua or Muffin](ComputerVision-ITAI1378/L04-Chihuahua-or-Muffin/README.md) — fully connected image classifier.
+- [Chihuahua or Muffin with a CNN](ComputerVision-ITAI1378/L05-Chihuahua-or-Muffin-CNN/README.md) — CNN classification and experiments.
+- [Object Detection and Segmentation](ComputerVision-ITAI1378/L06-Detection-and-Segmentation/README.md) — YOLO11 and SAM 2 demonstrations.
 
 ## Contact
 
